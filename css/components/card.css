@@ -1,0 +1,50 @@
+.card {
+  padding: 20px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 6px;
+  width: 750px; 
+  margin: 40px 20px;
+  white-space: nowrap;
+  background-color: rgba(90, 70, 35, 0.5) ;
+  height: 150px;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+  flex-basis: 200;
+  flex-grow: 1;
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.card img {
+  width: 160px;
+  height: 120;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding: 0 20px;
+  font-size: 24px;
+  margin: 0; 
+ 
+  display: block; 
+}
+
+.btn-blue {
+  background-color: #574130; 
+  color: white;
+  padding: 15px 25px;
+  border-radius: 4px;
+  text-decoration: none;
+  flex-shrink: 0;
+  display: block;
+  white-space: nowrap;
+}
+
+
+

@@ -1,0 +1,17 @@
+.btn-blue {
+    background-color: rgb(139, 94, 60); 
+    padding: 20px;
+    margin: 20px auto;
+    width: 200px; 
+    display: block; 
+    border-radius: 8px;
+    border: 1px solid rgba(0,0,0,0.05);
+    text-align: center;
+    font-family: 'Funnel Sans', sans-serif;
+    text-decoration: none; 
+    color: white; 
+    cursor: pointer; 
+}
+.btn-blue:hover {
+    background-color: rgb(89, 54, 32); 
+}
